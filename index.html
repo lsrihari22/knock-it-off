@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Knock it off</title>
+<meta name="claude:search" content="A funny physics game where you are a cat pushing expensive things off a table with your paw. You must freeze whenever your human looks round from the telly, and you have 90 seconds before dinner to cause as much damage as you can. Bright cartoon living room. Similar to red light, green light, or Untitled Goose Game.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Titan+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" tabindex="-1" aria-label="A cat behind a table covered in breakable things, with its human watching telly in the background"></canvas>
+
+<div id="hud" hidden>
+  <p><span>Damage</span><b id="score">$0</b></p>
+  <p id="clock"><span>Dinner in</span><b id="time">1:30</b></p>
+  <p><span>Sprayed</span><b id="strikes" role="img"><i></i><i></i><i></i></b></p>
+</div>
+<button id="mute">Mute</button>
+<button id="meow" hidden>Meow</button>
+
+<section id="menu">
+  <h1>Knock it off</h1>
+  <p>You are a cat. The table is full of nice things.</p>
+  <ul>
+    <li><b>Push</b> things over the edge with your paw.</li>
+    <li><b>Freeze</b> when your human looks round. Loud smashes make them look.</li>
+    <li><b>Go wild</b> when the telly goes boom. Nobody can hear you.</li>
+  </ul>
+  <div id="coats" role="group" aria-label="Choose your cat"></div>
+  <button id="play" class="big">Be a cat</button>
+</section>
+
+<section id="over" hidden>
+  <h2 id="verdict"></h2>
+  <p id="rank"></p>
+  <ul id="lines"></ul>
+  <p class="sum"><span>Total damage</span><b id="total"></b></p>
+  <p id="best"></p>
+  <div class="row"><button id="again" class="big">Do it again</button><button id="copy">Copy my crimes</button></div>
+</section>
+
+<script src="lib/matter.min.js"></script>
+<script src="js/items.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/room.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
